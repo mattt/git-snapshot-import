@@ -2,6 +2,8 @@ module github.com/mattt/git-snapshot-import
 
 go 1.24.5
 
+toolchain go1.27.4
+
 require github.com/charmbracelet/lipgloss v1.0.0
 
 require (
